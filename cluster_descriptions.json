@@ -1,0 +1,22 @@
+{
+  "0": {
+    "name": "Wykształcone miłośniczki psów i natury",
+    "description": "Kobiety z wyższym wykształceniem, najczęściej w wieku 35-54 lata. Lubią psy i wypoczynek nad wodą lub w górach."
+  },
+  "1": {
+    "name": "Praktyczni górscy odkrywcy",
+    "description": "Głównie mężczyźni ze średnim wykształceniem. Chętnie spędzają czas w górach i lubią zwierzęta."
+  },
+  "2": {
+    "name": "Aktywni górscy profesjonaliści",
+    "description": "Mężczyźni z wyższym wykształceniem, którzy zdecydowanie preferują góry i aktywny wypoczynek."
+  },
+  "3": {
+    "name": "Miłośnicy wypoczynku nad wodą",
+    "description": "Mężczyźni z wyższym wykształceniem, najczęściej wybierający wypoczynek nad wodą."
+  },
+  "4": {
+    "name": "Leśni spacerowicze",
+    "description": "Mężczyźni z wyższym wykształceniem, którzy najbardziej cenią czas spędzany w lesie."
+  }
+}
